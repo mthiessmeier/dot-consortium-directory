@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About &amp; Data Methodology | DOT Consortium Directory</title>
+  <meta name="description" content="How DOT Consortium Directory verifies live C/TPA pricing and queries the official FMCSA Motor Carrier Census dataset.">
+  <link rel="canonical" href="https://example.com/about.html">
+  <link rel="stylesheet" href="assets/style.css">
+  
+</head>
+<body>
+  <div class="disclosure-bar">
+    <div class="container">
+      <strong>Disclosure:</strong> This directory is free for owner-operators and small fleets. Some outbound provider links are affiliate or referral links that may earn us a commission at no extra cost to you. <a href="affiliate-disclosure.html">Read our full FTC disclosure</a>.
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span>DOT Consortium Directory</span>
+        <span class="brand-badge">49 CFR 382</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html#directory">Compare C/TPAs</a>
+        <a href="index.html#calculator">Cost Calculator</a>
+        <a href="new-authority-checklist.html">New Authority Checklist</a>
+        <a href="consortium-pricing-explained.html">Pricing Explained</a>
+        <a href="index.html#states">By State</a>
+        <a href="about.html">Methodology</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / About &amp; Methodology</div>
+    <h1>About &amp; Data Methodology</h1>
+    <div class="card" style="margin-bottom:1.25rem;">
+      <h2>Why We Built DOT Consortium Directory</h2>
+      <p>New owner-operators and small trucking fleets routinely face confusing "from $49" ads, undisclosed per-test charges, and aggressive third-party compliance callers the week their USDOT number goes live. This directory puts published C/TPA consortium pricing, test fees, and FMCSA requirements side by side in plain English.</p>
+    </div>
+    <div class="card" style="margin-bottom:1.25rem;">
+      <h2>1. Live FMCSA Carrier Census Data</h2>
+      <p>All US and state carrier counts on this site are queried directly from the U.S. Department of Transportation's public <a href="https://data.transportation.gov/Trucking-and-Motorcoaches/Company-Census-File/az4n-8mr2" target="_blank" rel="noopener noreferrer">FMCSA Company Census File (Dataset ID: az4n-8mr2)</a> via Socrata Open Data API.</p>
+      <ul class="check-list">
+        <li><strong>Query Date:</strong> 2026-12-18</li>
+        <li><strong>Endpoint:</strong> <code>https://data.transportation.gov/resource/az4n-8mr2.json</code></li>
+        <li><strong>Scope:</strong> Active US-domiciled motor carriers (<code>status_code='A' AND phy_country='US'</code>) across 50 US states and D.C. (2,224,364 active carriers total; 1,173,019 single-truck carriers; 157,275 added in 2026).</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>2. Provider Pricing Verification Policy</h2>
+      <p>Every provider price, feature, and watch-out note is verified directly from that provider's live public webpage on <strong>2026-12-18</strong>. We do not estimate unstated fees or fabricate reviews. If a provider does not publish a fixed dollar price publicly, we state that clearly and link to their official page.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="color:#fff;">DOT Consortium Directory</strong>
+          <p>Independent pricing directory for FMCSA DOT drug &amp; alcohol testing consortiums (C/TPAs) and new-authority compliance partners. Prices verified from public provider pages on 2026-12-18.</p>
+        </div>
+        <div>
+          <strong style="color:#fff;">Compliance Guides</strong>
+          <p><a href="new-authority-checklist.html">New MC/DOT Authority Checklist</a><br>
+          <a href="consortium-pricing-explained.html">Consortium Pricing &amp; Hidden Fees</a><br>
+          <a href="about.html">About &amp; Data Methodology</a><br>
+          <a href="affiliate-disclosure.html">FTC Affiliate Disclosure</a></p>
+        </div>
+        <div>
+          <strong style="color:#fff;">Official FMCSA Resources</strong>
+          <p><a href="https://www.fmcsa.dot.gov/regulations/drug-alcohol-testing/overview-drug-and-alcohol-rules" target="_blank" rel="noopener noreferrer">FMCSA Drug &amp; Alcohol Overview</a><br>
+          <a href="https://clearinghouse.fmcsa.dot.gov/" target="_blank" rel="noopener noreferrer">FMCSA Clearinghouse Portal</a><br>
+          <a href="https://data.transportation.gov/Trucking-and-Motorcoaches/Company-Census-File/az4n-8mr2" target="_blank" rel="noopener noreferrer">FMCSA Motor Carrier Census Data</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Informational resource only — not legal advice and not affiliated with FMCSA, USDOT, or UCR. Always confirm current pricing and federal requirements directly with your provider and <a href="https://www.fmcsa.dot.gov/" target="_blank" rel="noopener noreferrer">fmcsa.dot.gov</a>.
+      </div>
+    </div>
+  </footer>
+  
+</body>
+</html>

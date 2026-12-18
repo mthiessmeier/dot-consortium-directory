@@ -1,0 +1,24 @@
+{
+  "site_name": "DOT Consortium Directory",
+  "tagline": "Transparent DOT Drug & Alcohol Consortium (C/TPA) Pricing for Owner-Operators & Small Fleets",
+  "base_url": "https://example.com",
+  "contact_name": "Michael Thiessmeier",
+  "last_verified": "2026-12-18",
+  "fmcsa_random_drug_rate_pct": 50,
+  "fmcsa_random_alcohol_rate_pct": 10,
+  "featured_states": [
+    "california",
+    "texas",
+    "florida",
+    "new-york",
+    "georgia"
+  ],
+  "official_references": {
+    "fmcsa_overview": "https://www.fmcsa.dot.gov/regulations/drug-alcohol-testing/overview-drug-and-alcohol-rules",
+    "fmcsa_program": "https://www.fmcsa.dot.gov/regulations/drug-alcohol-testing-program",
+    "fmcsa_clearinghouse": "https://clearinghouse.fmcsa.dot.gov/",
+    "fmcsa_best_practices_pdf": "https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/docs/Best_Practices_for_DOT_Random_Drug_and_Alcohol_Testing_508CLN.pdf",
+    "fmcsa_census_dataset": "https://data.transportation.gov/Trucking-and-Motorcoaches/Company-Census-File/az4n-8mr2",
+    "fmcsa_census_api": "https://data.transportation.gov/resource/az4n-8mr2.json"
+  }
+}

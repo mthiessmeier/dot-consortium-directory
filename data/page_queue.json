@@ -1,0 +1,516 @@
+{
+  "created_at": "2026-12-18",
+  "description": "Nightly publishing queue: remaining 46 US states/DC by FMCSA carrier count interleaved with 12 practical DOT compliance & comparison guides.",
+  "queue": [
+    {
+      "id": "state-pennsylvania",
+      "type": "state",
+      "slug": "pennsylvania",
+      "state_code": "PA",
+      "title": "Pennsylvania DOT Drug & Alcohol Consortium Directory (PA)",
+      "output_path": "docs/states/pennsylvania.html",
+      "priority_metric": 83103
+    },
+    {
+      "id": "state-michigan",
+      "type": "state",
+      "slug": "michigan",
+      "state_code": "MI",
+      "title": "Michigan DOT Drug & Alcohol Consortium Directory (MI)",
+      "output_path": "docs/states/michigan.html",
+      "priority_metric": 78439
+    },
+    {
+      "id": "guide-hotshot-trucking-consortium-requirements",
+      "type": "guide",
+      "slug": "hotshot-trucking-consortium-requirements",
+      "title": "Hotshot Trucking DOT Consortium Requirements: CDL vs. Non-CDL (Under 26,001 lbs)",
+      "output_path": "docs/guides/hotshot-trucking-consortium-requirements.html",
+      "description": "When hotshot operators need a DOT drug & alcohol consortium under 49 CFR Part 382 based on GVWR/GCWR thresholds, trailer weight, and CDL requirements."
+    },
+    {
+      "id": "state-minnesota",
+      "type": "state",
+      "slug": "minnesota",
+      "state_code": "MN",
+      "title": "Minnesota DOT Drug & Alcohol Consortium Directory (MN)",
+      "output_path": "docs/states/minnesota.html",
+      "priority_metric": 76735
+    },
+    {
+      "id": "state-wisconsin",
+      "type": "state",
+      "slug": "wisconsin",
+      "state_code": "WI",
+      "title": "Wisconsin DOT Drug & Alcohol Consortium Directory (WI)",
+      "output_path": "docs/states/wisconsin.html",
+      "priority_metric": 65904
+    },
+    {
+      "id": "guide-fmcsa-clearinghouse-annual-query-guide",
+      "type": "guide",
+      "slug": "fmcsa-clearinghouse-annual-query-guide",
+      "title": "FMCSA Clearinghouse Annual Query Guide for Owner-Operators",
+      "output_path": "docs/guides/fmcsa-clearinghouse-annual-query-guide.html",
+      "description": "How owner-operators register in the FMCSA Drug & Alcohol Clearinghouse, designate a C/TPA, purchase query plans, and stay compliant with annual limited queries."
+    },
+    {
+      "id": "state-illinois",
+      "type": "state",
+      "slug": "illinois",
+      "state_code": "IL",
+      "title": "Illinois DOT Drug & Alcohol Consortium Directory (IL)",
+      "output_path": "docs/states/illinois.html",
+      "priority_metric": 56355
+    },
+    {
+      "id": "state-north-carolina",
+      "type": "state",
+      "slug": "north-carolina",
+      "state_code": "NC",
+      "title": "North Carolina DOT Drug & Alcohol Consortium Directory (NC)",
+      "output_path": "docs/states/north-carolina.html",
+      "priority_metric": 54546
+    },
+    {
+      "id": "guide-dot-random-testing-rates-explained",
+      "type": "guide",
+      "slug": "dot-random-testing-rates-explained",
+      "title": "FMCSA DOT Random Drug & Alcohol Testing Rates (50% Drug / 10% Alcohol) Explained",
+      "output_path": "docs/guides/dot-random-testing-rates-explained.html",
+      "description": "How the federal 50% controlled substances and 10% alcohol random testing rates work in a shared C/TPA consortium pool."
+    },
+    {
+      "id": "state-ohio",
+      "type": "state",
+      "slug": "ohio",
+      "state_code": "OH",
+      "title": "Ohio DOT Drug & Alcohol Consortium Directory (OH)",
+      "output_path": "docs/states/ohio.html",
+      "priority_metric": 52512
+    },
+    {
+      "id": "state-washington",
+      "type": "state",
+      "slug": "washington",
+      "state_code": "WA",
+      "title": "Washington DOT Drug & Alcohol Consortium Directory (WA)",
+      "output_path": "docs/states/washington.html",
+      "priority_metric": 51279
+    },
+    {
+      "id": "guide-evergreen-comply-vs-vertical-identity",
+      "type": "guide",
+      "slug": "evergreen-comply-vs-vertical-identity",
+      "title": "Evergreen Comply vs. Vertical Identity: Real Annual Cost Comparison",
+      "output_path": "docs/guides/evergreen-comply-vs-vertical-identity.html",
+      "description": "Side-by-side verified pricing comparison between Evergreen Comply ($99/yr randoms included) and Vertical Identity ($85/yr + $69/test + DQF Pro)."
+    },
+    {
+      "id": "state-colorado",
+      "type": "state",
+      "slug": "colorado",
+      "state_code": "CO",
+      "title": "Colorado DOT Drug & Alcohol Consortium Directory (CO)",
+      "output_path": "docs/states/colorado.html",
+      "priority_metric": 50763
+    },
+    {
+      "id": "state-new-jersey",
+      "type": "state",
+      "slug": "new-jersey",
+      "state_code": "NJ",
+      "title": "New Jersey DOT Drug & Alcohol Consortium Directory (NJ)",
+      "output_path": "docs/states/new-jersey.html",
+      "priority_metric": 50152
+    },
+    {
+      "id": "guide-all-inclusive-vs-pay-per-test-consortium",
+      "type": "guide",
+      "slug": "all-inclusive-vs-pay-per-test-consortium",
+      "title": "All-Inclusive vs. Pay-Per-Test DOT Consortiums: Which Costs Less?",
+      "output_path": "docs/guides/all-inclusive-vs-pay-per-test-consortium.html",
+      "description": "Math-backed breakdown of when a flat all-inclusive consortium beats a low base-fee pay-per-test consortium for 1-truck vs. 5-truck carriers."
+    },
+    {
+      "id": "state-indiana",
+      "type": "state",
+      "slug": "indiana",
+      "state_code": "IN",
+      "title": "Indiana DOT Drug & Alcohol Consortium Directory (IN)",
+      "output_path": "docs/states/indiana.html",
+      "priority_metric": 47296
+    },
+    {
+      "id": "state-maryland",
+      "type": "state",
+      "slug": "maryland",
+      "state_code": "MD",
+      "title": "Maryland DOT Drug & Alcohol Consortium Directory (MD)",
+      "output_path": "docs/states/maryland.html",
+      "priority_metric": 44555
+    },
+    {
+      "id": "guide-owner-operator-pre-employment-drug-test-rules",
+      "type": "guide",
+      "slug": "owner-operator-pre-employment-drug-test-rules",
+      "title": "Pre-Employment DOT Drug Test Rules for New Owner-Operators",
+      "output_path": "docs/guides/owner-operator-pre-employment-drug-test-rules.html",
+      "description": "Why solo owner-operators with a new USDOT number still must complete a verified negative pre-employment DOT drug test before hauling their first CDL load."
+    },
+    {
+      "id": "state-kentucky",
+      "type": "state",
+      "slug": "kentucky",
+      "state_code": "KY",
+      "title": "Kentucky DOT Drug & Alcohol Consortium Directory (KY)",
+      "output_path": "docs/states/kentucky.html",
+      "priority_metric": 43570
+    },
+    {
+      "id": "state-massachusetts",
+      "type": "state",
+      "slug": "massachusetts",
+      "state_code": "MA",
+      "title": "Massachusetts DOT Drug & Alcohol Consortium Directory (MA)",
+      "output_path": "docs/states/massachusetts.html",
+      "priority_metric": 40156
+    },
+    {
+      "id": "guide-how-to-designate-ctpa-fmcsa-clearinghouse",
+      "type": "guide",
+      "slug": "how-to-designate-ctpa-fmcsa-clearinghouse",
+      "title": "How to Designate a C/TPA in the FMCSA Clearinghouse (Step-by-Step)",
+      "output_path": "docs/guides/how-to-designate-ctpa-fmcsa-clearinghouse.html",
+      "description": "Exact steps owner-operators must follow under 49 CFR 382.705 to designate a Consortium/Third-Party Administrator inside clearinghouse.fmcsa.dot.gov."
+    },
+    {
+      "id": "state-alabama",
+      "type": "state",
+      "slug": "alabama",
+      "state_code": "AL",
+      "title": "Alabama DOT Drug & Alcohol Consortium Directory (AL)",
+      "output_path": "docs/states/alabama.html",
+      "priority_metric": 35725
+    },
+    {
+      "id": "state-arizona",
+      "type": "state",
+      "slug": "arizona",
+      "state_code": "AZ",
+      "title": "Arizona DOT Drug & Alcohol Consortium Directory (AZ)",
+      "output_path": "docs/states/arizona.html",
+      "priority_metric": 32118
+    },
+    {
+      "id": "guide-dot-new-entrant-safety-audit-drug-testing",
+      "type": "guide",
+      "slug": "dot-new-entrant-safety-audit-drug-testing",
+      "title": "Passing the FMCSA New Entrant Safety Audit: Drug & Alcohol Records Checklist",
+      "output_path": "docs/guides/dot-new-entrant-safety-audit-drug-testing.html",
+      "description": "The exact enrollment certificate, written policy, pre-employment negative result, and Clearinghouse query records FMCSA auditors request in your first 18 months."
+    },
+    {
+      "id": "state-nebraska",
+      "type": "state",
+      "slug": "nebraska",
+      "state_code": "NE",
+      "title": "Nebraska DOT Drug & Alcohol Consortium Directory (NE)",
+      "output_path": "docs/states/nebraska.html",
+      "priority_metric": 29196
+    },
+    {
+      "id": "state-oregon",
+      "type": "state",
+      "slug": "oregon",
+      "state_code": "OR",
+      "title": "Oregon DOT Drug & Alcohol Consortium Directory (OR)",
+      "output_path": "docs/states/oregon.html",
+      "priority_metric": 28970
+    },
+    {
+      "id": "guide-dot-post-accident-testing-rules",
+      "type": "guide",
+      "slug": "dot-post-accident-testing-rules",
+      "title": "DOT Post-Accident Drug & Alcohol Testing Thresholds (49 CFR 382.303)",
+      "output_path": "docs/guides/dot-post-accident-testing-rules.html",
+      "description": "When a crash triggers mandatory DOT post-accident alcohol (8-hour window) and drug (32-hour window) testing, and when it does not."
+    },
+    {
+      "id": "state-oklahoma",
+      "type": "state",
+      "slug": "oklahoma",
+      "state_code": "OK",
+      "title": "Oklahoma DOT Drug & Alcohol Consortium Directory (OK)",
+      "output_path": "docs/states/oklahoma.html",
+      "priority_metric": 27647
+    },
+    {
+      "id": "state-iowa",
+      "type": "state",
+      "slug": "iowa",
+      "state_code": "IA",
+      "title": "Iowa DOT Drug & Alcohol Consortium Directory (IA)",
+      "output_path": "docs/states/iowa.html",
+      "priority_metric": 26880
+    },
+    {
+      "id": "guide-boc3-and-ucr-for-new-trucking-authorities",
+      "type": "guide",
+      "slug": "boc3-and-ucr-for-new-trucking-authorities",
+      "title": "BOC-3 Process Agent & UCR Registration Costs for New Authorities",
+      "output_path": "docs/guides/boc3-and-ucr-for-new-trucking-authorities.html",
+      "description": "What BOC-3 and UCR cost when filing directly vs. using published flat-fee partners like Annual Permit ($60 BOC-3 / $97 UCR) and Fast Trucking Compliance ($75 BOC-3)."
+    },
+    {
+      "id": "state-missouri",
+      "type": "state",
+      "slug": "missouri",
+      "state_code": "MO",
+      "title": "Missouri DOT Drug & Alcohol Consortium Directory (MO)",
+      "output_path": "docs/states/missouri.html",
+      "priority_metric": 26840
+    },
+    {
+      "id": "state-tennessee",
+      "type": "state",
+      "slug": "tennessee",
+      "state_code": "TN",
+      "title": "Tennessee DOT Drug & Alcohol Consortium Directory (TN)",
+      "output_path": "docs/states/tennessee.html",
+      "priority_metric": 26014
+    },
+    {
+      "id": "guide-switch-dot-consortium-mid-year",
+      "type": "guide",
+      "slug": "switch-dot-consortium-mid-year",
+      "title": "How to Switch DOT Consortiums Mid-Year Without a Compliance Gap",
+      "output_path": "docs/guides/switch-dot-consortium-mid-year.html",
+      "description": "Step-by-step checklist for changing your C/TPA, updating your FMCSA Clearinghouse designation, and preserving your previous random testing records."
+    },
+    {
+      "id": "state-virginia",
+      "type": "state",
+      "slug": "virginia",
+      "state_code": "VA",
+      "title": "Virginia DOT Drug & Alcohol Consortium Directory (VA)",
+      "output_path": "docs/states/virginia.html",
+      "priority_metric": 25503
+    },
+    {
+      "id": "state-south-carolina",
+      "type": "state",
+      "slug": "south-carolina",
+      "state_code": "SC",
+      "title": "South Carolina DOT Drug & Alcohol Consortium Directory (SC)",
+      "output_path": "docs/states/south-carolina.html",
+      "priority_metric": 25187
+    },
+    {
+      "id": "guide-box-truck-consortium-requirements",
+      "type": "guide",
+      "slug": "box-truck-consortium-requirements",
+      "title": "Do 26-Foot Box Truck Owner-Operators Need a DOT Consortium?",
+      "output_path": "docs/guides/box-truck-consortium-requirements.html",
+      "description": "Clarifying the 26,000 lb vs. 26,001 lb GVWR rule, CDL triggers, and hazmat placard exceptions for box truck operators."
+    },
+    {
+      "id": "state-utah",
+      "type": "state",
+      "slug": "utah",
+      "state_code": "UT",
+      "title": "Utah DOT Drug & Alcohol Consortium Directory (UT)",
+      "output_path": "docs/states/utah.html",
+      "priority_metric": 24032
+    },
+    {
+      "id": "state-connecticut",
+      "type": "state",
+      "slug": "connecticut",
+      "state_code": "CT",
+      "title": "Connecticut DOT Drug & Alcohol Consortium Directory (CT)",
+      "output_path": "docs/states/connecticut.html",
+      "priority_metric": 21912
+    },
+    {
+      "id": "state-kansas",
+      "type": "state",
+      "slug": "kansas",
+      "state_code": "KS",
+      "title": "Kansas DOT Drug & Alcohol Consortium Directory (KS)",
+      "output_path": "docs/states/kansas.html",
+      "priority_metric": 19165
+    },
+    {
+      "id": "state-maine",
+      "type": "state",
+      "slug": "maine",
+      "state_code": "ME",
+      "title": "Maine DOT Drug & Alcohol Consortium Directory (ME)",
+      "output_path": "docs/states/maine.html",
+      "priority_metric": 14269
+    },
+    {
+      "id": "state-idaho",
+      "type": "state",
+      "slug": "idaho",
+      "state_code": "ID",
+      "title": "Idaho DOT Drug & Alcohol Consortium Directory (ID)",
+      "output_path": "docs/states/idaho.html",
+      "priority_metric": 13962
+    },
+    {
+      "id": "state-mississippi",
+      "type": "state",
+      "slug": "mississippi",
+      "state_code": "MS",
+      "title": "Mississippi DOT Drug & Alcohol Consortium Directory (MS)",
+      "output_path": "docs/states/mississippi.html",
+      "priority_metric": 12694
+    },
+    {
+      "id": "state-louisiana",
+      "type": "state",
+      "slug": "louisiana",
+      "state_code": "LA",
+      "title": "Louisiana DOT Drug & Alcohol Consortium Directory (LA)",
+      "output_path": "docs/states/louisiana.html",
+      "priority_metric": 12526
+    },
+    {
+      "id": "state-new-mexico",
+      "type": "state",
+      "slug": "new-mexico",
+      "state_code": "NM",
+      "title": "New Mexico DOT Drug & Alcohol Consortium Directory (NM)",
+      "output_path": "docs/states/new-mexico.html",
+      "priority_metric": 11464
+    },
+    {
+      "id": "state-west-virginia",
+      "type": "state",
+      "slug": "west-virginia",
+      "state_code": "WV",
+      "title": "West Virginia DOT Drug & Alcohol Consortium Directory (WV)",
+      "output_path": "docs/states/west-virginia.html",
+      "priority_metric": 11216
+    },
+    {
+      "id": "state-arkansas",
+      "type": "state",
+      "slug": "arkansas",
+      "state_code": "AR",
+      "title": "Arkansas DOT Drug & Alcohol Consortium Directory (AR)",
+      "output_path": "docs/states/arkansas.html",
+      "priority_metric": 11108
+    },
+    {
+      "id": "state-nevada",
+      "type": "state",
+      "slug": "nevada",
+      "state_code": "NV",
+      "title": "Nevada DOT Drug & Alcohol Consortium Directory (NV)",
+      "output_path": "docs/states/nevada.html",
+      "priority_metric": 10609
+    },
+    {
+      "id": "state-montana",
+      "type": "state",
+      "slug": "montana",
+      "state_code": "MT",
+      "title": "Montana DOT Drug & Alcohol Consortium Directory (MT)",
+      "output_path": "docs/states/montana.html",
+      "priority_metric": 9065
+    },
+    {
+      "id": "state-wyoming",
+      "type": "state",
+      "slug": "wyoming",
+      "state_code": "WY",
+      "title": "Wyoming DOT Drug & Alcohol Consortium Directory (WY)",
+      "output_path": "docs/states/wyoming.html",
+      "priority_metric": 6849
+    },
+    {
+      "id": "state-north-dakota",
+      "type": "state",
+      "slug": "north-dakota",
+      "state_code": "ND",
+      "title": "North Dakota DOT Drug & Alcohol Consortium Directory (ND)",
+      "output_path": "docs/states/north-dakota.html",
+      "priority_metric": 6616
+    },
+    {
+      "id": "state-alaska",
+      "type": "state",
+      "slug": "alaska",
+      "state_code": "AK",
+      "title": "Alaska DOT Drug & Alcohol Consortium Directory (AK)",
+      "output_path": "docs/states/alaska.html",
+      "priority_metric": 6613
+    },
+    {
+      "id": "state-south-dakota",
+      "type": "state",
+      "slug": "south-dakota",
+      "state_code": "SD",
+      "title": "South Dakota DOT Drug & Alcohol Consortium Directory (SD)",
+      "output_path": "docs/states/south-dakota.html",
+      "priority_metric": 6439
+    },
+    {
+      "id": "state-new-hampshire",
+      "type": "state",
+      "slug": "new-hampshire",
+      "state_code": "NH",
+      "title": "New Hampshire DOT Drug & Alcohol Consortium Directory (NH)",
+      "output_path": "docs/states/new-hampshire.html",
+      "priority_metric": 6178
+    },
+    {
+      "id": "state-hawaii",
+      "type": "state",
+      "slug": "hawaii",
+      "state_code": "HI",
+      "title": "Hawaii DOT Drug & Alcohol Consortium Directory (HI)",
+      "output_path": "docs/states/hawaii.html",
+      "priority_metric": 5582
+    },
+    {
+      "id": "state-delaware",
+      "type": "state",
+      "slug": "delaware",
+      "state_code": "DE",
+      "title": "Delaware DOT Drug & Alcohol Consortium Directory (DE)",
+      "output_path": "docs/states/delaware.html",
+      "priority_metric": 5080
+    },
+    {
+      "id": "state-rhode-island",
+      "type": "state",
+      "slug": "rhode-island",
+      "state_code": "RI",
+      "title": "Rhode Island DOT Drug & Alcohol Consortium Directory (RI)",
+      "output_path": "docs/states/rhode-island.html",
+      "priority_metric": 4310
+    },
+    {
+      "id": "state-vermont",
+      "type": "state",
+      "slug": "vermont",
+      "state_code": "VT",
+      "title": "Vermont DOT Drug & Alcohol Consortium Directory (VT)",
+      "output_path": "docs/states/vermont.html",
+      "priority_metric": 2372
+    },
+    {
+      "id": "state-district-of-columbia",
+      "type": "state",
+      "slug": "district-of-columbia",
+      "state_code": "DC",
+      "title": "District of Columbia DOT Drug & Alcohol Consortium Directory (DC)",
+      "output_path": "docs/states/district-of-columbia.html",
+      "priority_metric": 862
+    }
+  ]
+}

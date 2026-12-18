@@ -1,0 +1,70 @@
+{
+  "updated_at": "2026-12-18",
+  "note": "Set tracking_url to your approved affiliate/partner link once enrolled. build_site.py automatically uses tracking_url when non-empty, otherwise falls back to official_url.",
+  "links": {
+    "vertical-identity": {
+      "provider_name": "Vertical Identity",
+      "official_url": "https://www.verticalidentity.com/pricing/",
+      "affiliate_program_url": "https://www.verticalidentity.com/affiliates/",
+      "commission_note": "$30 flat per motor carrier enrolled in DOT consortium; paid monthly; free to join.",
+      "tracking_url": "",
+      "status": "ready_to_apply"
+    },
+    "evergreen-comply": {
+      "provider_name": "Evergreen Comply",
+      "official_url": "https://www.evergreencomply.com/consortium",
+      "affiliate_program_url": "https://www.evergreencomply.com/affiliates",
+      "commission_note": "$30 per driver enrolled in DOT consortium at signup (plus $40/$20 on training courses and $1 per MVR); paid within 30 days.",
+      "tracking_url": "",
+      "status": "ready_to_apply"
+    },
+    "trucking-comply": {
+      "provider_name": "Trucking Comply",
+      "official_url": "https://www.truckingcomply.com/",
+      "affiliate_program_url": "https://www.truckingcomply.com/partners",
+      "commission_note": "$25 per consortium referral once order clears (30 days after payment); no fee or quota.",
+      "tracking_url": "",
+      "status": "ready_to_apply"
+    },
+    "us-drug-test-centers": {
+      "provider_name": "US Drug Test Centers",
+      "official_url": "https://www.usdrugtestcenters.com/order-owner-operator-dot-compliance-random-consortium.html",
+      "affiliate_program_url": "",
+      "commission_note": "No public affiliate program verified; direct outreach candidate.",
+      "tracking_url": "",
+      "status": "direct_outreach"
+    },
+    "labworks-usa": {
+      "provider_name": "Labworks USA",
+      "official_url": "https://labworksusa.com/",
+      "affiliate_program_url": "https://labworksusa.com/",
+      "commission_note": "Resellers & Partners program noted on homepage (3 packages); direct outreach required.",
+      "tracking_url": "",
+      "status": "direct_outreach"
+    },
+    "national-drug-screening": {
+      "provider_name": "National Drug Screening",
+      "official_url": "https://www.nationaldrugscreening.com/product/owner-operator-dot-consortium-package/",
+      "affiliate_program_url": "",
+      "commission_note": "No public affiliate program verified; direct outreach candidate.",
+      "tracking_url": "",
+      "status": "direct_outreach"
+    },
+    "annual-permit": {
+      "provider_name": "Annual Permit",
+      "official_url": "https://annualpermit.com/",
+      "affiliate_program_url": "https://annualpermit.com/partners/",
+      "commission_note": "Fixed commission per paid order: $6.00 BOC-3 ($60), $9.70 UCR 0-2 trucks ($97), $27.50 owner-operator drug/alcohol setup ($275), $45.00 MC authority ($450), up to $127.50 Interstate CDL setup ($1,275).",
+      "tracking_url": "",
+      "status": "ready_to_apply"
+    },
+    "fast-trucking-compliance": {
+      "provider_name": "Fast Trucking Compliance",
+      "official_url": "https://www.fasttruckingcompliance.com/",
+      "affiliate_program_url": "https://www.fasttruckingcompliance.com/refer",
+      "commission_note": "$10 per paid BOC-3 referral ($20/filing via partner program); customer also receives $10 off BOC-3 ($75 regular).",
+      "tracking_url": "",
+      "status": "ready_to_apply"
+    }
+  }
+}
