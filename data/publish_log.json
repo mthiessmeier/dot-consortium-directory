@@ -1,4 +1,15 @@
 {
   "initialized_at": "2026-12-18",
-  "entries": []
+  "entries": [
+    {
+      "id": "state-pennsylvania",
+      "type": "state",
+      "slug": "pennsylvania",
+      "state_code": "PA",
+      "title": "Pennsylvania DOT Drug & Alcohol Consortium Directory (PA)",
+      "output_path": "docs/states/pennsylvania.html",
+      "priority_metric": 83103,
+      "published_at": "2026-12-18 23:29:56"
+    }
+  ]
 }

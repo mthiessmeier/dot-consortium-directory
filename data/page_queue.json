@@ -3,15 +3,6 @@
   "description": "Nightly publishing queue: remaining 46 US states/DC by FMCSA carrier count interleaved with 12 practical DOT compliance & comparison guides.",
   "queue": [
     {
-      "id": "state-pennsylvania",
-      "type": "state",
-      "slug": "pennsylvania",
-      "state_code": "PA",
-      "title": "Pennsylvania DOT Drug & Alcohol Consortium Directory (PA)",
-      "output_path": "docs/states/pennsylvania.html",
-      "priority_metric": 83103
-    },
-    {
       "id": "state-michigan",
       "type": "state",
       "slug": "michigan",
