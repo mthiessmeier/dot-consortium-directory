@@ -10,6 +10,16 @@
       "output_path": "docs/states/pennsylvania.html",
       "priority_metric": 83103,
       "published_at": "2026-12-18 23:29:56"
+    },
+    {
+      "id": "state-michigan",
+      "type": "state",
+      "slug": "michigan",
+      "state_code": "MI",
+      "title": "Michigan DOT Drug & Alcohol Consortium Directory (MI)",
+      "output_path": "docs/states/michigan.html",
+      "priority_metric": 78439,
+      "published_at": "2026-12-19 23:33:33"
     }
   ]
 }
