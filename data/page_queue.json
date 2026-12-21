@@ -3,14 +3,6 @@
   "description": "Nightly publishing queue: remaining 46 US states/DC by FMCSA carrier count interleaved with 12 practical DOT compliance & comparison guides.",
   "queue": [
     {
-      "id": "guide-hotshot-trucking-consortium-requirements",
-      "type": "guide",
-      "slug": "hotshot-trucking-consortium-requirements",
-      "title": "Hotshot Trucking DOT Consortium Requirements: CDL vs. Non-CDL (Under 26,001 lbs)",
-      "output_path": "docs/guides/hotshot-trucking-consortium-requirements.html",
-      "description": "When hotshot operators need a DOT drug & alcohol consortium under 49 CFR Part 382 based on GVWR/GCWR thresholds, trailer weight, and CDL requirements."
-    },
-    {
       "id": "state-minnesota",
       "type": "state",
       "slug": "minnesota",

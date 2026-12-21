@@ -20,6 +20,15 @@
       "output_path": "docs/states/michigan.html",
       "priority_metric": 78439,
       "published_at": "2026-12-19 23:33:33"
+    },
+    {
+      "id": "guide-hotshot-trucking-consortium-requirements",
+      "type": "guide",
+      "slug": "hotshot-trucking-consortium-requirements",
+      "title": "Hotshot Trucking DOT Consortium Requirements: CDL vs. Non-CDL (Under 26,001 lbs)",
+      "output_path": "docs/guides/hotshot-trucking-consortium-requirements.html",
+      "description": "When hotshot operators need a DOT drug & alcohol consortium under 49 CFR Part 382 based on GVWR/GCWR thresholds, trailer weight, and CDL requirements.",
+      "published_at": "2026-12-20 23:31:53"
     }
   ]
 }
