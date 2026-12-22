@@ -29,6 +29,16 @@
       "output_path": "docs/guides/hotshot-trucking-consortium-requirements.html",
       "description": "When hotshot operators need a DOT drug & alcohol consortium under 49 CFR Part 382 based on GVWR/GCWR thresholds, trailer weight, and CDL requirements.",
       "published_at": "2026-12-20 23:31:53"
+    },
+    {
+      "id": "state-minnesota",
+      "type": "state",
+      "slug": "minnesota",
+      "state_code": "MN",
+      "title": "Minnesota DOT Drug & Alcohol Consortium Directory (MN)",
+      "output_path": "docs/states/minnesota.html",
+      "priority_metric": 76735,
+      "published_at": "2026-12-21 23:32:37"
     }
   ]
 }

@@ -3,15 +3,6 @@
   "description": "Nightly publishing queue: remaining 46 US states/DC by FMCSA carrier count interleaved with 12 practical DOT compliance & comparison guides.",
   "queue": [
     {
-      "id": "state-minnesota",
-      "type": "state",
-      "slug": "minnesota",
-      "state_code": "MN",
-      "title": "Minnesota DOT Drug & Alcohol Consortium Directory (MN)",
-      "output_path": "docs/states/minnesota.html",
-      "priority_metric": 76735
-    },
-    {
       "id": "state-wisconsin",
       "type": "state",
       "slug": "wisconsin",
@@ -485,6 +476,30 @@
       "title": "District of Columbia DOT Drug & Alcohol Consortium Directory (DC)",
       "output_path": "docs/states/district-of-columbia.html",
       "priority_metric": 862
+    },
+    {
+      "id": "guide-dot-random-drug-test-on-days-off-rules",
+      "type": "guide",
+      "slug": "dot-random-drug-test-on-days-off-rules",
+      "title": "DOT Random Drug Test Notices on Days Off: 49 CFR 382.305 Rules & Refusal Risks",
+      "output_path": "docs/guides/dot-random-drug-test-on-days-off-rules.html",
+      "description": "What owner-operators and CDL drivers must know about random DOT drug and alcohol testing on off-duty days, notification deadlines, what counts as a refusal, and how to avoid an automatic Clearinghouse violation."
+    },
+    {
+      "id": "guide-fmcsa-clearinghouse-cdl-downgrade-return-to-duty",
+      "type": "guide",
+      "slug": "fmcsa-clearinghouse-cdl-downgrade-return-to-duty",
+      "title": "FMCSA Clearinghouse CDL Downgrade & Return-to-Duty (SAP) Guide for Owner-Operators",
+      "output_path": "docs/guides/fmcsa-clearinghouse-cdl-downgrade-return-to-duty.html",
+      "description": "How Clearinghouse 'Prohibited' status triggers automatic state CDL downgrades, why solo owner-operators cannot self-report return-to-duty tests, and the exact SAP + C/TPA steps to get reinstated."
+    },
+    {
+      "id": "guide-new-authority-dot-compliance-scams-and-grace-period-myths",
+      "type": "guide",
+      "slug": "new-authority-dot-compliance-scams-and-grace-period-myths",
+      "title": "New Authority DOT Compliance Scams & \"Grace Period\" Myths (Consortium, BOC-3 & UCR)",
+      "output_path": "docs/guides/new-authority-dot-compliance-scams-and-grace-period-myths.html",
+      "description": "Why new MC/DOT authorities have zero grace period before dispatch for DOT drug testing and Clearinghouse setup, how to spot overpriced consortium and UCR/BOC-3 third-party solicitations, and what fair market pricing actually looks like."
     }
   ]
 }
